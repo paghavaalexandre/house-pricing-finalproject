@@ -1,5 +1,20 @@
+Name: scikit-learn
+Version: 1.8.0
+
+Name: seaborn
+Version: 0.13.2
+
+Name: pandas
+Version: 2.3.3
+
+Name: numpy
+Version: 2.4.0
+
+Name: matplotlib
+Version: 3.10.8
+
 pandas
 numpy
+scikit-learn
 matplotlib
 seaborn
-scikit-learn
