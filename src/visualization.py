@@ -49,4 +49,3 @@ def correlation_heatmap(df):
     sns.heatmap(df.corr(numeric_only=True), annot=True)
     plt.title("Correlation Heatmap")
     plt.show()
-

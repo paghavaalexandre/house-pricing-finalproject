@@ -1,8 +1,9 @@
 import pandas as pd
 import numpy as np
-
+#loading the data
 def load_raw_data(path="../data/raw/housing.csv"):
     return pd.read_csv(path)
+#this functions cleans the housing dataset of california
 def clean_data(df):
     df=df.copy()
     df["total_bedrooms"] = df["total_bedrooms"].fillna(df['total_bedrooms'].mean())
